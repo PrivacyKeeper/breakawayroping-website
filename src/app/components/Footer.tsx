@@ -29,6 +29,9 @@ export default function Footer() {
               <Link href="/support" className="text-muted transition hover:text-gold">
                 Support
               </Link>
+              <a href="https://rodeoapps.pro" className="text-muted transition hover:text-gold">
+                Rodeoapps.pro
+              </a>
             </div>
           </div>
           <div>
