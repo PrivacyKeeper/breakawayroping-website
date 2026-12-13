@@ -15,8 +15,10 @@ const features = [
     id: "social",
     icon: "👥",
     title: "Social & Community",
-    desc: "Share Your Runs. Connect With Your Roping Family.",
+    desc: "One Social Network Across Every Rodeoapps.pro App",
     detail: [
+      "One Rodeoapps.pro account: follow and message ropers, barrel racers, and every other discipline across all the rodeo apps",
+      "Short-video Reels feed for runs, practice, and horse content",
       "Post photos and video of your runs straight to your feed",
       "Stories that disappear in 24 hours",
       "Like, comment, bookmark, and repost",
@@ -166,18 +168,17 @@ const features = [
   {
     id: "training",
     icon: "🎯",
-    title: "Training & AI",
-    desc: "Two Seconds, Fully Analyzed (Premium)",
+    title: "AI Run Analysis",
+    desc: "Upload A Run. Get A Coach's Breakdown.",
     detail: [
-      "Barrier margin in milliseconds, tracked across a whole season",
-      "Delivery consistency — the single best predictor of catch percentage",
-      "Loop shape at the calf: open, collapsed, or tipped",
-      "Slack and stop timing, from catch to string break",
-      "Side-by-side against your own reference run",
-      "Predicted catch percentage and average time trend",
-      "Drill library: dummy work, ground work, box work, barrier timing",
-      "Calf welfare and humane handling education",
-      "Book coaching sessions and clinics in the app",
+      "Free: one AI Quick Check every month",
+      "Premium: 3 full AI analyses a month, shared across every Rodeoapps.pro app",
+      "Seven-phase breakdown: box and start, barrier and score, rate and position, swing and delivery, catch and string break, horse stop, rider position",
+      "Run outcome read from the video: barrier, catch, string break, swings, and estimated time",
+      "Coded faults with plain-English fixes, tracked from run to run",
+      "Clips that are not breakaway roping (tie-down, team roping, barrels) are turned away without using a credit",
+      "Premium walk-around horse baseline: measured distances using your horse's height in hands as the scale",
+      "Need more? Add-on analysis packs for Premium members",
     ],
   },
   {
@@ -230,24 +231,6 @@ const features = [
       "A minor's recruiting profile never goes public automatically at 18",
     ],
   },
-  {
-    id: "producers",
-    icon: "💼",
-    title: "Producers & Pros",
-    desc: "The Fastest Scoring Screen In Rodeo (Premium)",
-    detail: [
-      "One time field, one catch selector, one barrier toggle — under three taps per run",
-      "A full go-round entered without ever leaving one screen",
-      "Class builder with divisional splits, age brackets, and sidepots",
-      "Score line and barrier trip rope length recorded and locked for the go-round",
-      "Calf draw and calf tracking with speed, duck, and stop flags",
-      "Equipment check log for judges running random string and flag checks",
-      "Divisional payouts with ground money and office charge",
-      "Day sheet, draw order, and back numbers",
-      "Trainer and clinician profiles with booking",
-      "Sponsorship hub with deliverable tracking and analytics",
-    ],
-  },
 ];
 
 const pricing = [
@@ -256,7 +239,9 @@ const pricing = [
     price: "$0",
     period: "/forever",
     perks: [
-      "Roper profile and community feed",
+      "Roper profile and the shared Rodeoapps.pro social feed",
+      "Follow and message riders in every rodeo app",
+      "1 AI Quick Check per month",
       "Event discovery and entries",
       "Practice run log",
       "Equipment check",
@@ -273,8 +258,10 @@ const pricing = [
     featured: true,
     perks: [
       "Everything in Free",
-      "AI run analysis and barrier margin tracking",
-      "Video breakdown and side-by-side comparison",
+      "One Premium unlocks every Rodeoapps.pro app",
+      "3 full AI analyses a month, shared across the apps",
+      "Walk-around horse baseline and measured scaling",
+      "Add-on analysis packs (Premium members only)",
       "Drill library and coaching bookings",
       "Equine health dashboard and vet records",
       "Live streaming",
@@ -440,7 +427,7 @@ export default function Home() {
         <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
           {[
             { label: "Ropers", note: "Open, youth, senior, novice" },
-            { label: "Producers", note: "Jackpots, series, rodeos" },
+            { label: "All Rodeo", note: "Follow riders across Rodeoapps.pro" },
             { label: "Coaches", note: "High school, college, barns" },
             { label: "Families", note: "Parents, guardians, fans" },
           ].map((who) => (
