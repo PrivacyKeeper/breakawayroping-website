@@ -178,7 +178,7 @@ const features = [
       "Coded faults with plain-English fixes, tracked from run to run",
       "Clips that are not breakaway roping (tie-down, team roping, barrels) are turned away without using a credit",
       "Premium walk-around horse baseline: measured distances using your horse's height in hands as the scale",
-      "Need more? Add-on analysis packs for Premium members",
+      "Need more? Add-on analysis packs for Premium members: $0.99 for 1, $3.99 for 5, $6.99 for 10. Pack analyses work in any Rodeoapps.pro app",
     ],
   },
   {
@@ -253,15 +253,16 @@ const pricing = [
   },
   {
     name: "Premium",
-    price: "$4.99",
+    price: "$5.99",
     period: "/mo",
     featured: true,
     perks: [
       "Everything in Free",
-      "One Premium unlocks every Rodeoapps.pro app",
+      "One Premium works across every Rodeoapps.pro app",
       "3 full AI analyses a month, shared across the apps",
       "Walk-around horse baseline and measured scaling",
-      "Add-on analysis packs (Premium members only)",
+      "Add-on analysis packs (Premium members only): $0.99 for 1, $3.99 for 5, $6.99 for 10",
+      "AI analyses and pack analyses can be used in any Rodeoapps.pro app",
       "Drill library and coaching bookings",
       "Equine health dashboard and vet records",
       "Live streaming",
@@ -271,12 +272,12 @@ const pricing = [
   },
   {
     name: "Annual",
-    price: "$49.99",
+    price: "$59.99",
     period: "/yr",
     best: true,
     perks: [
       "Everything in Premium",
-      "Save $10 versus monthly",
+      "Save $11.89 versus paying monthly",
       "Early access to new features",
       "Exclusive community badge",
     ],
@@ -583,9 +584,14 @@ export default function Home() {
             </div>
           ))}
         </div>
+        <p className="mx-auto mt-10 max-w-3xl text-center text-sm text-[#c8d4e4]">
+          One Premium subscription works across all Rodeoapps.pro apps: the AI
+          analyses included each month and any analysis packs you buy can be used
+          in any of them.
+        </p>
       </section>
 
-      {/* Waitlist */}
+{/* Waitlist */}
       <section id="waitlist" className="mx-auto max-w-xl px-6 py-20 text-center">
         <h2 className="mb-4 text-3xl font-bold tracking-wider text-gold uppercase">
           Get Early Access

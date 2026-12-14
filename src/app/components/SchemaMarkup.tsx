@@ -17,13 +17,13 @@ export default function SchemaMarkup() {
       },
       {
         "@type": "Offer",
-        price: "4.99",
+        price: "5.99",
         priceCurrency: "USD",
         name: "Premium Monthly",
       },
       {
         "@type": "Offer",
-        price: "49.99",
+        price: "59.99",
         priceCurrency: "USD",
         name: "Premium Annual",
       },
